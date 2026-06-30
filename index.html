@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BloodLink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">🏠 Home</a>
+    <a href="donor.html">🩸 Donate Blood</a>
+    <a href="request.html">🚨 Need Blood</a>
+    <a href="search.html">🔍 Search Donors</a>
+    <a href="feed.html">📋 Emergency Feed</a>
+    <a href="organ.html">❤️ Organ Donation</a>
+    <a href="about.html">ℹ️ About</a>
+    <button id="darkModeBtn">🌙 Dark Mode</button>
+    <a href="bloodbank.html">🩸 Blood Banks</a>
+</nav>
+
+<div class="container">
+
+    <h1>🩸 BloodLink</h1>
+
+    <p>Connecting Donors and Patients to Save Lives</p>
+
+    <div class="dashboard">
+
+        <a href="donor.html" class="card-btn">
+            🩸 Donate Blood
+        </a>
+
+        <a href="request.html" class="card-btn">
+            🚨 Need Blood
+        </a>
+
+        <a href="search.html" class="card-btn">
+            🔍 Search Donors
+        </a>
+
+        <a href="feed.html" class="card-btn">
+            📋 Emergency Feed
+        </a>
+
+        <a href="organ.html" class="card-btn">
+            ❤️ Organ Donation
+        </a>
+        <a href="bloodbank.html" class="card-btn">
+            🩸 Blood Banks
+        </a>
+
+
+        
+
+        
+
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h2>👥 Total Donors</h2>
+            <p id="donorCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>🚨 Active Requests</h2>
+            <p id="requestCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>❤️ Organ Donors</h2>
+            <p id="organCount">0</p>
+        </div>
+        <div class="stat-card">
+    <h2>🚫 Reported Users</h2>
+    <p id="reportedUsers">0</p>
+</div>
+
+
+
+
+
+<div id="hospitalList">
+
+<script type="module" src="bloodbanks-tamilnadu.js"></script>
+
+    </div>
+
+</div>
+<script type="module" src="dashboard.js"></script>
+
+
+<footer>
+    <p>© 2026 BloodLink | Connecting Donors & Patients ❤️</p>
+</footer>
+<script src="darkmode.js"></script>
+</body>
+</html>
